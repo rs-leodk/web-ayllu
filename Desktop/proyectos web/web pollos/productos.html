@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos: pollo, gallina y huevos | AYLLU N&amp;O S.A.C.</title>
+    <meta name="description"
+        content="Pollo para carne o brasa, gallina doble pechuga y colorada, pecho, pierna, alitas, menudencia y huevos rosados y pardos. Cotiza por teléfono o WhatsApp.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0d47a1">
+    <!-- Opción recomendada para Google Search -->
+    <link rel="shortcut icon" href="img/Favicom.png" type="image/png">
+    <link rel="icon" sizes="192x192" href="img/Favicom.png" type="image/png">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:site_name" content="Grupo AYLLU N&amp;O S.A.C.">
+    <meta property="og:title" content="Productos: pollo, gallina y huevos | AYLLU N&amp;O S.A.C.">
+    <meta property="og:description" content="Pollo, gallina y huevos por paquete. Consulta precios y disponibilidad.">
+    <!-- Imagen que sale al compartir el enlace (WhatsApp, Facebook).
+         Cuando publiques la web, cambia esta ruta por la dirección completa,
+         por ejemplo: https://TU-DOMINIO.com/img/logo.png -->
+    <meta property="og:image" content="img/logo.png">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Franja superior -->
+    <header class="top-bar py-2">
+        <div class="container d-flex justify-content-between align-items-center">
+
+            <!-- Logo circular -->
+            <a href="index.html" class="d-flex align-items-center text-decoration-none">
+                <div
+                    class="logo-circle rounded-circle bg-white d-flex align-items-center justify-content-center overflow-hidden me-3">
+                    <!-- pegar logo aquí -->
+                    <img src="img/logo.png" alt="Logo AYLLU">
+                </div>
+                <div class="text-start">
+                    <span class="brand-grupo d-block text-uppercase fw-semibold">Grupo</span>
+                    <span class="brand-name display-font fw-bold d-block">AYLLU</span>
+                    <div class="d-flex align-items-center gap-2 mt-1" style="line-height: 1;">
+                        <span class="brand-no fw-bold">N&amp;O</span>
+                        <span class="brand-sac fw-bold">S.A.C.</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Navegación -->
+            <nav class="main-nav" aria-label="Principal">
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door-fill nav-ico"
+                                aria-hidden="true"></i><span>Inicio</span></a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="productos.html"><i
+                                class="bi bi-box-seam nav-ico" aria-hidden="true"></i><span>Productos</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html"><i class="bi bi-people-fill nav-ico"
+                                aria-hidden="true"></i><span>Nosotros</span></a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Encabezado de la página -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Productos</h1>
+                <p>Pollo, gallina y huevos para tu negocio. Elige lo que necesitas y consulta el precio del día.</p>
+            </div>
+        </section>
+
+        <!-- Gallina -->
+        <section class="section-pad" id="tipos">
+            <div class="container">
+                <h2 class="section-title">Gallina</h2>
+                <div class="title-bar"></div>
+                <p class="fs-5 mb-4">Disponible en dos variedades:</p>
+                <!-- FOTOS DE REFERENCIA: guarda tus imágenes en la carpeta img/ con estos nombres:
+                     gallina-doble-pechuga.jpg y gallina-colorada.jpg
+                     Peso recomendado: menos de 200 KB cada una (.jpg o .webp). -->
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <article class="variante-card">
+                            <div class="foto-slot foto-claro">
+                                <span class="foto-ph"><i class="bi bi-image"></i>Aquí va la foto<small>Gallina doble
+                                        pechuga</small></span>
+                                <img src="img/gallinadoble.jpg" alt="Gallina doble pechuga" loading="lazy"
+                                    onerror="this.remove()">
+                            </div>
+                            <h3 class="variante-nombre">Gallina doble pechuga</h3>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <article class="variante-card var-dorado">
+                            <div class="foto-slot foto-claro">
+                                <span class="foto-ph"><i class="bi bi-image"></i>Aquí va la foto<small>Gallina
+                                        colorada</small></span>
+                                <img src="img/gallinaCol.jpg" alt="Gallina colorada" loading="lazy"
+                                    onerror="this.remove()">
+                            </div>
+                            <h3 class="variante-nombre">Gallina colorada</h3>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Para qué: carne o brasa -->
+        <section class="section-pad section-azul-claro" id="uso">
+            <div class="container">
+                <h2 class="section-title">Pollo para carne o para brasa</h2>
+                <div class="title-bar mb-2"></div>
+                <p class="text-muted fs-5 mb-4">Pasa el puntero por la foto (o tócala en el celular) para ver otra
+                    imagen.</p>
+                <!-- FOTOS: guarda tus imágenes en la carpeta img/ con estos nombres:
+                     carne-1.jpg, carne-2.jpg, brasa-1.jpg, brasa-2.jpg
+                     La foto 1 se ve primero y la foto 2 aparece al cambiar. Menos de 200 KB cada una. -->
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="mv-box mv-foto">
+                            <button type="button" class="swap" aria-label="Pollo para carne: ver otra foto">
+                                <span class="swap-slide swap-a">
+                                    <span class="swap-ph"><i class="bi bi-image"></i>Aquí va la foto 1<small>Pollo para carne</small></span>
+                                    <img src="img/polloC.jpg" alt="Pollo para carne" loading="lazy" onerror="this.remove()">
+                                </span>
+                                <span class="swap-slide swap-b">
+                                    <span class="swap-ph"><i class=""></i><small>Pollo</small></span>
+                                    <img src="img/pollo_cortado_200kb.jpg" alt="Pollo para carne, otra vista" loading="lazy" onerror="this.remove()">
+                                </span>
+                                <span class="swap-hint"><i class="bi bi-arrow-repeat"></i><span class="h-hover">Pasa el puntero</span><span class="h-touch">Toca para ver</span></span>
+                            </button>
+                            <h3 class="mt-3"><i class="bi bi-basket2-fill me-2"></i>Para carne</h3>
+                            <p class="mb-0 fs-5">Para vender por piezas y cocinar todos los días: restaurantes,
+                                mercados, bodegas y comedores.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mv-box mv-vision mv-foto">
+                            <button type="button" class="swap" aria-label="Pollo para brasa: ver otra foto">
+                                <span class="swap-slide swap-a">
+                                    <span class="swap-ph"><i class="bi bi-image"></i>Aquí va la foto 1<small>Pollo para brasa</small></span>
+                                    <img src="img/braza.jpg" alt="Pollo para brasa" loading="lazy" onerror="this.remove()">
+                                </span>
+                                <span class="swap-slide swap-b">
+                                    <span class="swap-ph"><i class="bi bi-images"></i>Aquí va la foto 2<small>Pollo para brasa (otra vista)</small></span>
+                                    <img src="img/braza1.jpg" alt="Pollo para brasa, otra vista" loading="lazy" onerror="this.remove()">
+                                </span>
+                                <span class="swap-hint"><i class="bi bi-arrow-repeat"></i><span class="h-hover">Pasa el puntero</span><span class="h-touch">Toca para ver</span></span>
+                            </button>
+                            <h3 class="mt-3"><i class="bi bi-fire me-2"></i>Para brasa</h3>
+                            <p class="mb-0 fs-5">Para negocios que trabajan a la brasa: pollerías y restaurantes que
+                                sirven pollo a la parrilla.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partes del pollo -->
+        <section class="section-pad" id="partes">
+            <div class="container">
+                <h2 class="section-title">Partes del pollo</h2>
+                <div class="title-bar mb-2"></div>
+                <p class="text-muted fs-5 mb-4">Ofrecemos piezas de pollo al por mayor, nos acomodamos al pedido y la necesidad del cliente.</p>
+                <!-- FOTOS: guarda tus imágenes en la carpeta img/ con estos nombres:
+                     pecho-1.jpg, pecho-2.jpg, pierna-1.jpg, pierna-2.jpg,
+                     alitas-1.jpg, alitas-2.jpg, menudencia-1.jpg, menudencia-2.jpg
+                     La foto 1 se ve primero (pollo crudo) y la foto 2 aparece al cambiar. -->
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <article class="parte">
+                            <button type="button" class="swap" aria-label="Pecho: ver otra foto">
+                                <span class="swap-slide swap-a">
+                                    <span class="swap-ph"><i class="bi bi-image"></i>Aquí va la foto 1<small>Pecho
+                                            (crudo)</small></span>
+                                    <img src="img/pecho.jpg" alt="Pecho crudo" loading="lazy" onerror="this.remove()">
+                                </span>
+                                <span class="swap-slide swap-b">
+                                    <span class="swap-ph"><i class="bi bi-images"></i>Aquí va la foto
+                                        2<small>Pecho</small></span>
+                                    <img src="img/pecho2.jpg" alt="Pecho" loading="lazy" onerror="this.remove()">
+                                </span>
+                                <span class="swap-hint"><i class="bi bi-arrow-repeat"></i><span class="h-hover">Pasa el
+                                        puntero</span><span class="h-touch">Toca para ver</span></span>
+                            </button>
+                            <h3 class="parte-nombre">Pecho</h3>
+                            <p class="parte-desc">Pechuga de pollo, lista para filetear o cocinar.</p>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <article class="parte">
+                            <button type="button" class="swap" aria-label="Pierna: ver otra foto">
+                                <span class="swap-slide swap-a">
+                                    <span class="swap-ph"><i class="bi bi-image"></i>Aquí va la foto 1<small>Pierna
+                                            (crudo)</small></span>
+                                    <img src="img/piernitas.jpg" alt="Pierna crudo" loading="lazy"
+                                        onerror="this.remove()">
+                                </span>
+                                <span class="swap-slide swap-b">
+                                    <span class="swap-ph"><i class="bi bi-images"></i>Aquí va la foto
+                                        2<small>Pierna</small></span>
+                                    <img src="img/piernitas2.jpg" alt="Pierna" loading="lazy" onerror="this.remove()">
+                                </span>
+                                <span class="swap-hint"><i class="bi bi-arrow-repeat"></i><span class="h-hover">Pasa el
+                                        puntero</span><span class="h-touch">Toca para ver</span></span>
+                            </button>
+                            <h3 class="parte-nombre">Pierna</h3>
+                            <p class="parte-desc">Pierna de pollo, para el plato del día o la parrilla.</p>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <article class="parte">
+                            <button type="button" class="swap" aria-label="Alitas: ver otra foto">
+                                <span class="swap-slide swap-a">
+                                    <span class="swap-ph"><i class="bi bi-image"></i>Aquí va la foto 1<small>Alitas
+                                            (crudo)</small></span>
+                                    <img src="img/alita.jpg" alt="Alitas crudo" loading="lazy"
+                                        onerror="this.remove()">
+                                </span>
+                                <span class="swap-slide swap-b">
+                                    <span class="swap-ph"><i class="bi bi-images"></i>Aquí va la foto
+                                        2<small>Alitas</small></span>
+                                    <img src="img/alitas2.jpg" alt="Alitas" loading="lazy" onerror="this.remove()">
+                                </span>
+                                <span class="swap-hint"><i class="bi bi-arrow-repeat"></i><span class="h-hover">Pasa el
+                                        puntero</span><span class="h-touch">Toca para ver</span></span>
+                            </button>
+                            <h3 class="parte-nombre">Alitas</h3>
+                            <p class="parte-desc">Alitas para freír, hornear o preparar a la parrilla.</p>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <article class="parte">
+                            <button type="button" class="swap" aria-label="Menudencia: ver otra foto">
+                                <span class="swap-slide swap-a">
+                                    <span class="swap-ph"><i class="bi bi-image"></i>Aquí va la foto 1<small>Menudencia
+                                            (crudo)</small></span>
+                                    <img src="img/menudencia.jpg" alt="Menudencia crudo" loading="lazy"
+                                        onerror="this.remove()">
+                                </span>
+                                <span class="swap-slide swap-b">
+                                    <span class="swap-ph"><i class="bi bi-images"></i>Aquí va la foto
+                                        2<small>Menudencia</small></span>
+                                    <img src="img/menudencia2.jpg" alt="Menudencia" loading="lazy"
+                                        onerror="this.remove()">
+                                </span>
+                                <span class="swap-hint"><i class="bi bi-arrow-repeat"></i><span class="h-hover">Pasa el
+                                        puntero</span><span class="h-touch">Toca para ver</span></span>
+                            </button>
+                            <h3 class="parte-nombre">Menudencia</h3>
+                            <p class="parte-desc">Mollejas, corazones e hígados, por kilo.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Huevos -->
+        <section class="section-pad section-crema" id="huevos">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row justify-content-md-between align-items-md-center gap-3 gap-md-4 mb-4">
+                    <div>
+                        <h2 class="section-title">Huevos</h2>
+                        <div class="title-bar mb-2"></div>
+                        <p class="text-muted fs-5 mb-0">Sabemos lo importante que es cuidar tu presupuesto y recibir insumos de calidad. Por ello, la empresa proveedora registra el precio por kilo actualizado diariamente y pesa cada pedido antes de enviarlo. Recibes un insumo fresco con el valor justo que marca la balanza del distribuidor.</p>
+                    </div>
+                    <div class="price-egg" id="egg-price-box">
+                        <span class="price-egg-label">Precio del Huevo por Kg HOY</span>
+                        <div class="price-egg-row">
+                            <span class="currency display-font">S/</span>
+                            <span id="egg-price-counter" aria-live="polite">0.00</span>
+                            <span class="price-egg-unit">/ kg</span>
+                        </div>
+                        <p class="price-updated price-egg-date mb-0">
+                            <i class="bi bi-check-circle-fill me-1" aria-hidden="true"></i><span id="egg-updated-text"></span>
+                        </p>
+                    </div>
+                </div>
+                <!-- FOTOS: guarda tus imágenes en la carpeta img/ con estos nombres:
+                     huevo-rosado-1.jpg, huevo-rosado-2.jpg, huevo-pardo-1.jpg, huevo-pardo-2.jpg
+                     Menos de 200 KB cada una. Las reseñas de abajo son de ejemplo: cámbialas a tu gusto. -->
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <article class="parte">
+                            <button type="button" class="swap" aria-label="Huevo rosado: ver otra foto">
+                                <span class="swap-slide swap-a">
+                                    <span class="swap-ph"><i class="bi bi-image"></i>Aquí va la foto 1<small>Huevo rosado</small></span>
+                                    <img src="img/huevorosado.jpg" alt="Huevo rosado" loading="lazy" onerror="this.remove()">
+                                </span>
+                                <span class="swap-slide swap-b">
+                                    <span class="swap-ph"><i class=""></i><small>Huevo rosado</small></span>
+                                    <img src="img/huevo-rosado-2.jpg" alt="Huevo rosado, otra vista" loading="lazy" onerror="this.remove()">
+                                </span>
+                                <span class="swap-hint"><i class="bi bi-arrow-repeat"></i><span class="h-hover">Pasa el puntero</span><span class="h-touch">Toca para ver</span></span>
+                            </button>
+                            <h3 class="parte-nombre">Huevo rosado</h3>
+                            <p class="parte-desc">Huevo de cáscara rosada, listo para cocinar o vender.</p>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <article class="parte">  
+                            <button type="button" class="swap" aria-label="Huevo pardo: ver otra foto">
+                                <span class="swap-slide swap-a">
+                                    <span class="swap-ph"><i class="bi bi-image"></i>Aquí va la foto 1<small>Huevo pardo</small></span>
+                                    <img src="img/huevopardo.jpg" alt="Huevo pardo" loading="lazy" onerror="this.remove()">
+                                </span>
+                                <span class="swap-slide swap-b">
+                                    <span class="swap-ph"><i class=""></i><small>Huevo pardo</small></span>
+                                    <img src="img/huevo-pardo-2.jpg" alt="Huevo pardo, otra vista" loading="lazy" onerror="this.remove()">
+                                </span>
+                                <span class="swap-hint"><i class="bi bi-arrow-repeat"></i><span class="h-hover">Pasa el puntero</span><span class="h-touch">Toca para ver</span></span>
+                            </button>
+                            <h3 class="parte-nombre">Huevo pardo</h3>
+                            <p class="parte-desc">Huevo de cáscara parda, para la cocina diaria o la venta.</p>
+                        </article>
+                    </div>
+                </div>
+                <a href="https://wa.me/51933475416?text=Hola,%20quiero%20consultar%20el%20precio%20de%20los%20huevos."
+                    target="_blank" rel="noopener" class="btn btn-rojo btn-lg rounded-pill px-4 fw-bold mt-4">
+                    <i class="bi bi-whatsapp me-2"></i> Consultar precio de huevos
+                </a>
+            </div>
+        </section>
+
+        <!-- Llamado a la acción -->
+        <section class="cta-banner">
+            <div
+                class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 text-center text-md-start">
+                <h2 class="m-0">¿Listo para hacer tu pedido?</h2>
+                <div class="d-flex flex-column flex-sm-row gap-2">
+                    <a href="index.html#cotizar" class="btn btn-blanco btn-lg rounded-pill px-4 fw-bold">
+                        <i class="bi bi-calculator-fill me-2"></i> Solicitar Cotización
+                    </a>
+                    <a href="https://wa.me/51933475416?text=Hola,%20deseo%20cotizar%20un%20pedido." target="_blank"
+                        rel="noopener" class="btn btn-outline-light btn-lg rounded-pill px-4 fw-bold">
+                        <i class="bi bi-whatsapp me-2"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página / contacto -->
+    <footer class="footer-contact text-white pt-5 pb-4 mt-auto">
+        <div class="container">
+            <div class="row g-4 text-center text-md-start">
+                <div class="col-md-4">
+                    <div class="d-flex align-items-center justify-content-center justify-content-md-start mb-2">
+                        <i class="bi bi-envelope-fill footer-icon fs-3 me-3"></i>
+                        <div>
+                            <h5 class="m-0 fw-bold">Correo</h5>
+                            <a href="mailto:grupo.ayllu.adm@gmail.com" class="footer-link">grupo.ayllu.adm@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="d-flex align-items-center justify-content-center justify-content-md-start mb-2">
+                        <i class="bi bi-telephone-fill footer-icon fs-3 me-3"></i>
+                        <div>
+                            <h5 class="m-0 fw-bold">Llámanos</h5>
+                            <div
+                                class="d-flex align-items-center gap-2 justify-content-center justify-content-md-start flex-wrap">
+                                <a href="tel:+51933475416" class="footer-link fs-4 fw-bold"
+                                    data-copy-phone="+51 933 475 416" title="Tocar para llamar">+51 933 475 416</a>
+                                <button type="button" class="btn-copy" data-copy-phone="+51 933 475 416"
+                                    aria-label="Copiar número de teléfono">
+                                    <i class="bi bi-clipboard me-1"></i>Copiar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="d-flex align-items-center justify-content-center justify-content-md-start mb-2">
+                        <i class="bi bi-geo-alt-fill footer-icon fs-3 me-3"></i>
+                        <div>
+                            <h5 class="m-0 fw-bold">Visítanos</h5>
+                            <a href="#" data-maps-link target="_blank" rel="noopener" class="footer-link">Pucusana, Lima
+                                (ver en Google Maps)</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-4 border-light opacity-25">
+
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="m-0 footer-text">&copy; 2026 Grupo AYLLU N&amp;O S.A.C. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="https://www.facebook.com/share/1DyHLhWVPp/?mibextid=wwXIfr" target="_blank" rel="noopener"
+                        class="btn btn-outline-light rounded-circle me-2 d-inline-flex align-items-center justify-content-center" style="width:44px;height:44px;" aria-label="Facebook de Grupo AYLLU" title="Facebook">
+                        <i class="bi bi-facebook" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://wa.me/51933475416?text=Hola,%20deseo%20cotizar%20un%20pedido." target="_blank"
+                        rel="noopener" class="btn btn-blanco rounded-pill px-4 py-2 fw-bold shadow-sm">
+                        <i class="bi bi-whatsapp me-2"></i> WhatsApp Directo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
